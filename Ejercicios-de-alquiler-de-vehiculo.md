@@ -1,4 +1,4 @@
-#Alquiler  de Vehiculos
+<h1>Alquiler  de Vehiculos</h1>
 
 <p>Desarrollar una aplicación que permita calcular los precios de alquiler de una empresa de alquiler de vehículos. 
 Cada vehículo se identifica unívoca mente por medio de su matrícula. La empresa alquila distintos tipos de vehículos, tanto para transporte de personas como de carga. En la actualidad los vehículos alquilados por la empresa son: coches, micro-buses, furgonetas de carga y camiones.
